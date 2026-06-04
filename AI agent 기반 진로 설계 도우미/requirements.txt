@@ -1,0 +1,12 @@
+langgraph
+langchain-core
+langchain-anthropic
+langchain-openai
+langchain-chroma
+chromadb
+pydantic
+python-dotenv
+streamlit
+tiktoken
+pytest
+
